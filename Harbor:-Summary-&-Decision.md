@@ -1,5 +1,7 @@
 Harbor repository: <https://github3.cisco.com/dna-platform-ui/harbor-elements>
+
 Harbor storybook: <http://harbor.cisco.com/?path=/docs/home--page&nav=0>
+
 New Harbor docs page: <http://harbor.cisco.com:30021/docs>
 
 ## Part of the investigation
