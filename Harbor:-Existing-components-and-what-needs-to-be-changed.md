@@ -1,7 +1,7 @@
 **General requirements for all listed components below:**
+
 To modify the styling of the existing Harbor elements according to Momentum design guide, it will be necessary to create Momentum themes (minimum Dark & Light, maybe more) within Harbor. This includes overrides of component styling as Magnetic theme does it, seen here:
 https://github3.cisco.com/dna-platform-ui/harbor-elements/blob/master/src/components/styles/styles/themes/magnetic.css
-
 
 | Name | Momentum React v2 Link | Figma link | Notes
 |---|---|---|---|
