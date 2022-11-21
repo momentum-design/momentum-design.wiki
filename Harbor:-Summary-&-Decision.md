@@ -25,6 +25,7 @@ New Harbor docs page: <http://harbor.cisco.com:30021/docs>
 ## Possible Paths we can take
 
 1. **Use Harbor**
+
     1.a. Add everything we need to the existing Harbor repository
     - We would need to tell our consumers to use Harbor with the Momentum theme
     - Current state of development in harbor isn't made for external contributions
