@@ -1,5 +1,3 @@
-### Component Tokens discussion (9th Nov, 2022)
-
 For this discussion: Taking the assumption that designers will maintain component tokens
 
 Requirements:
